@@ -4,5 +4,3 @@
 ![](https://github-readme-stats.shion.dev/api?username=Sapfire151&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Sapfire151&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sapfire151&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sapfire151) 
